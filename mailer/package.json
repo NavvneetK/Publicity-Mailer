@@ -1,0 +1,16 @@
+{
+  "name": "mailer",
+  "version": "1.0.0",
+  "description": "A Mass Mailing Interface for Participation Mailing",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Debatreya Das",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "uncanny-mailer": "^2.0.0"
+  }
+}
